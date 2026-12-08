@@ -1,6 +1,1 @@
-{
- "code": 39,
- "name": "6.7",
- "url": "https://github.com/wanflix-licence/licence/releases/download/v6.7/wanflix.apk",
- "notes": "Video fullscreen fixed. Duration display fixed. Updates now arrive inside the app."
-}
+{"code": 40, "name": "6.8", "url": "https://github.com/wanflix-licence/licence/releases/download/v6.8/wanflix.apk", "notes": "Downloads fixed: failed downloads now show the reason, redirects and more servers supported, Live TV channels fetch their link from the server."}
